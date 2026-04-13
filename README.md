@@ -52,3 +52,10 @@ npm install
 # Run development server
 ng serve --open
 ```
+## 📸 Demo
+
+### Upload PDF Screen
+![Upload PDF UI](docs/upload.png)
+
+### Chat Interface
+![Chat with PDF](docs/chat.png)
